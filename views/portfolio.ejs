@@ -1,0 +1,20 @@
+
+    <%- include("partials/header") %>
+    <main>
+
+        <div class="container">
+        <h1>Мое портфолио</h1>
+        <p>Здесь находятся мои работы</p>
+    <div class="projects-grid">
+        <% projects.forEach(project => { %>
+            <div class="project-card">
+                <h2><%= project.title %></h2>
+                <p><%= project.description %></p>
+                <a href="/portfolio/<%= project._id %>">Подробнее</a>
+            </div>
+       <% }) %>
+    </div>
+    
+    </div>
+    </main>
+<%- include("partials/footer") %>

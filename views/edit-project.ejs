@@ -1,0 +1,33 @@
+<%- include("partials/header") %>
+
+<main class="container">
+  <div class="edit-page">
+    <h1>Редактировать проект</h1>
+
+    <form class="project-form" method="post">
+      <label for="title">Название проекта</label>
+      <input
+        id="title"
+        type="text"
+        name="title"
+        value="<%= project.title %>"
+        required
+      />
+
+      <label for="description">Описание проекта</label>
+      <textarea id="description" name="description" required>
+<%= project.description %></textarea
+      >
+
+      <div class="form-actions">
+        <button class="btn btn-primary" type="submit">Сохранить</button>
+
+        <a class="btn btn-secondary" href="/portfolio/<%= project._id %>">
+          Отмена
+        </a>
+      </div>
+    </form>
+  </div>
+</main>
+
+<%- include("partials/footer") %>

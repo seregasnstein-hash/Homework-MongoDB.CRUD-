@@ -1,0 +1,21 @@
+<%- include("partials/header") %>
+
+<main class="container">
+  <div class="project-card">
+    <h1><%= project.title %></h1>
+
+    <p><%= project.description %></p>
+
+    <div class="form-actions">
+      <a class="btn btn-primary" href="/portfolio/<%= project._id %>/edit">
+        Редактировать
+      </a>
+
+      <form action="/portfolio/<%= project._id %>/delete" method="post">
+        <button class="btn btn-secondary" type="submit">Удалить</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<%- include("partials/footer") %>
